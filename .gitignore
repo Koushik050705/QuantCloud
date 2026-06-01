@@ -1,0 +1,28 @@
+# Node modules
+node_modules/
+
+# build outputs
+build/
+dist/
+
+# environment files
+.env
+*.local
+
+# Python environments
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
